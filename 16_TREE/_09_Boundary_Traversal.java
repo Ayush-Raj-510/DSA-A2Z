@@ -19,7 +19,6 @@ public class _09_Boundary_Traversal {
 
     // ANTI-CLOCKWISE
 
-    // Left boundary
     static void printLeftBoundary(Node root) {
 
         Node temp = root.left;
@@ -36,7 +35,6 @@ public class _09_Boundary_Traversal {
         }
     }
 
-    // Leaves: Left -> Right
     static void printLeaves(Node root) {
 
         if (root == null)
@@ -51,7 +49,6 @@ public class _09_Boundary_Traversal {
         printLeaves(root.Right);
     }
 
-    // Right boundary in reverse
     static void printRightBoundaryReverse(Node root) {
 
         Node temp = root.Right;
@@ -77,32 +74,22 @@ public class _09_Boundary_Traversal {
         if (root == null)
             return;
 
-        // Root
         System.out.print(root.data + " ");
 
-        // Left boundary
         printLeftBoundary(root);
-
-        // Leaves
         printLeaves(root);
-
-        // Right boundary in reverse
         printRightBoundaryReverse(root);
     }
 
 
     // CLOCKWISE 
 
-    // Right boundary
     static void printRightBoundary(Node root) {
 
         Node temp = root.Right;
-
         while (temp != null) {
-
             if (!isLeaf(temp))
                 System.out.print(temp.data + " ");
-
             if (temp.Right != null)
                 temp = temp.Right;
             else
@@ -110,12 +97,10 @@ public class _09_Boundary_Traversal {
         }
     }
 
-    // Leaves: Right -> Left
     static void printLeavesReverse(Node root) {
 
         if (root == null)
             return;
-
         if (isLeaf(root)) {
             System.out.print(root.data + " ");
             return;
@@ -125,7 +110,6 @@ public class _09_Boundary_Traversal {
         printLeavesReverse(root.left);
     }
 
-    // Left boundary in reverse
     static void printLeftBoundaryReverse(Node root) {
 
         Node temp = root.left;
@@ -151,16 +135,9 @@ public class _09_Boundary_Traversal {
         if (root == null)
             return;
 
-        // Root
         System.out.print(root.data + " ");
-
-        // Right boundary
         printRightBoundary(root);
-
-        // Leaves Right -> Left
         printLeavesReverse(root);
-
-        // Left boundary in reverse
         printLeftBoundaryReverse(root);
     }
 
