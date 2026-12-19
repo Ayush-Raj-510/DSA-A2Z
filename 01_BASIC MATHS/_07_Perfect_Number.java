@@ -1,5 +1,8 @@
-import java.util.Scanner;
+// A Perfect Number is a number whose sum of all its proper divisors (excluding the number itself) is equal to the number.
+// Explanation: Proper divisors of 6 are 1, 2, 3.
+// Sum = 1 + 2 + 3 = 6.
 
+import java.util.Scanner;
 public class _07_Perfect_Number {
     public static boolean isperfect(int n) {
         int sum = 0;
