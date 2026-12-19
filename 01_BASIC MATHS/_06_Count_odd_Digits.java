@@ -1,3 +1,6 @@
+// Problem Statement (PS)
+// Given an integer n, count the number of odd digits present in the number and return the count.
+
 import java.util.Scanner;
 public class _06_Count_odd_Digits {
     public static void main(String[] args) {
