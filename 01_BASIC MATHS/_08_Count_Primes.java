@@ -19,7 +19,7 @@ public class _08_Count_Primes {
         }
         for (int i = 2; i * i < n; i++) {
             if (prime[i]) {
-                for (int j = i * i; j < n; j += i) {
+                for (int j = i * i; j < n; j = j + i) {
                     prime[j] = false;
                 }
             }
