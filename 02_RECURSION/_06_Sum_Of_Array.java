@@ -18,6 +18,7 @@ public class _06_Sum_Of_Array {
             System.out.print("Enter " + i + " index : ");
             arr[i] = sc.nextInt();
         }
-        System.out.print("Sum of an array : "+arraysum(arr, 0));
+        System.out.print("Sum of an array : " + arraysum(arr, 0));
+        sc.close();
     }
 }
