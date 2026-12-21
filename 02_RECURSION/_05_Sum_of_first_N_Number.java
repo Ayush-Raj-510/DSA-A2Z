@@ -1,7 +1,7 @@
 // sum of n digits using recursion (functional method)
 
 import java.util.Scanner;
-public class _05_q4_2nd_method {
+public class _05_Sum_of_first_N_Number {
         static int sum(int n){
           if (n == 0) {
             return 0;

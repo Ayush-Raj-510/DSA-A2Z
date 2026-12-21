@@ -2,7 +2,7 @@
 // print 1 to n lineraly using recursion
 
 import java.util.Scanner;
-public class _03_q2 {
+public class _02_q2 {
     static void no(int i,int n){
         if (i > n) {
             return;

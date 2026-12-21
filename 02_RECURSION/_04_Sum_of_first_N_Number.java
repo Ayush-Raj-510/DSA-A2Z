@@ -2,7 +2,7 @@
 // sum of n digits using recursion parameterised method
 
 import java.util.Scanner;
-public class _05_q4_1st_method {
+public class _04_Sum_of_first_N_Number {
       static void sum(int n,int sum){
           if (n < 1) {
             System.out.print("sum : "+sum);

@@ -2,7 +2,7 @@
 // print from n to 1 
 
 import java.util.Scanner;
-public class _04_q3 {
+public class _03_q3 {
       static void no(int i,int n){
         if (i < 1) {
             return;
