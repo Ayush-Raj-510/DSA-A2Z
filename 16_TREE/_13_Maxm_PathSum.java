@@ -1,3 +1,21 @@
+// Maximum Path Sum in Binary Tree
+// Maximum Path Sum is a very important Binary Tree problem. Isme hume tree ke andar aisa path find karna hai jiska sum maximum ho.
+
+// Given tree:
+//        -10
+//        /  \
+//       9    20
+//           /  \
+//          15   7
+
+
+// Possible paths:
+// 9 → -10 → 20 → 15 = 34
+// 9 → -10 → 20 → 7 = 36
+// 15 → 20 → 7 = 42
+// 15 → 20 = 35
+// Maximum Path Sum = 42
+
 import java.util.*;
 class Node {
     int data;
