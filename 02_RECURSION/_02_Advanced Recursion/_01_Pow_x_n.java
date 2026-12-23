@@ -4,6 +4,31 @@
 // Output: 1024.00000
 
 
+// RECURSION LOGIC
+
+// class Solution {
+//     public double myPow(double x, int n) {
+//         if (n == 0) {
+//             return 1;
+//         }
+//         if (n < 0) {
+//             return 1 / myPow(x, -n);
+//         }
+//         return x * myPow(x, n - 1);
+//     }
+// }
+
+// But it will fail in leetcode qno. 50 because :
+// 1. Recursion depth can become very large.
+// 2. It can cause Stack Overflow.
+// 3. -n overflows for Integer.MIN_VALUE.
+// 4. Time complexity: (O(|n|)).
+
+
+
+
+// Accepted and corrected Logic : 
+
 import java.util.Scanner;
 public class _01_Pow_x_n {
     public static double pow(double x, int n) {
@@ -17,8 +42,7 @@ public class _01_Pow_x_n {
             if (power % 2 == 1) {
                 result = result * x;
                 power--;
-            } 
-            else {
+            } else {
                 x = x * x;
                 power = power / 2;
             }
