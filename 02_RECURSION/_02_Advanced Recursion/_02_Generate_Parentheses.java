@@ -11,17 +11,17 @@
 
 
 import java.util.*;
-public class _02_Generate_Parantheses {
-    public static void createParantheses(int n, int open, int close, String str, List<String> ans) {
+public class _02_Generate_Parentheses {
+    public static void createParentheses(int n, int open, int close, String str, List<String> ans) {
         if (str.length() == 2 * n) {
             ans.add(str);
             return;
         }
         if (open < n) {
-            createParantheses(n, open + 1, close, str + "(", ans);
+            createParentheses(n, open + 1, close, str + "(", ans);
         }
         if (close < open) {
-            createParantheses(n, open, close + 1, str + ")", ans);
+            createParentheses(n, open, close + 1, str + ")", ans);
         }
     }
     public static void main(String[] args) {
@@ -29,7 +29,7 @@ public class _02_Generate_Parantheses {
         System.out.print("Enter Number of pairs : ");
         int n = sc.nextInt();
         List<String> ans = new ArrayList<>();
-        createParantheses(n, 0, 0, "", ans);
+        createParentheses(n, 0, 0, "", ans);
         System.out.print("Valid and possible parentheses : ");
         System.out.print(ans);
         sc.close();
